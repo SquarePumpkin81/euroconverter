@@ -1,0 +1,27 @@
+* {
+    background-color: white;
+    font-family: Neue Montreal, sans-serif;
+    font-size: 20px;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+}
+
+h3 {
+    text-align: center;
+}
+
+.input-area {
+    text-align: center;
+}
+
+#converted {
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: Neue Montreal, sans-serif;
+}
